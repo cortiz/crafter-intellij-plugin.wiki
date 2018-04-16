@@ -26,6 +26,6 @@
 
 ### Project
 
-* (Import an existing Crafter CMS Site)[https://github.com/cortiz/crafter-intellij-plugin/wiki/import/site/CrafterCMSSite]
+* (Import an existing Crafter CMS Site)[https://github.com/cortiz/crafter-intellij-plugin/wiki/Import_CrafterCMSSite]
 
     
