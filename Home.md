@@ -28,7 +28,13 @@
 
 * [Import an existing Crafter CMS Site](https://github.com/cortiz/crafter-intellij-plugin/wiki/Import-Crafter-CMS-Site)
 
+* Groovy Scripts Code complete:
+  ![](https://raw.githubusercontent.com/wiki/cortiz/crafter-intellij-plugin/img/FeaturesOfGroovy.gif)    
 
-### Debuging
+  ![](https://raw.githubusercontent.com/wiki/cortiz/crafter-intellij-plugin/img/FeaturesOfGroovy2.gif)    
+
+
+### Debugging
+
 * [Debug Crafter CMS site groovy scripts](https://github.com/cortiz/crafter-intellij-plugin/wiki/Debug-Groovy-Scripts)
     
