@@ -11,7 +11,7 @@
 
 ## 1. Requirements 
 
-* Intelij CE or Ultimate 2017.1 or newer running on a **Java 8* JVM**
+* Intelij CE or Ultimate 2017.1 or newer running on a **Java 8* JVM*
 
 
 ## 2. Installing the plugin.
