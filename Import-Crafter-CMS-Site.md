@@ -2,8 +2,9 @@
 
 1. Use _File | New | Project from Existing Sources_,  _File | New | Module from Existing Sources_ Or _Import Project_
    ![](https://raw.githubusercontent.com/wiki/cortiz/crafter-IntelliJ-plugin/img/import_site_start_window.png)
-2. Select the Root folder of the Crafter CMS site you want to import.
-     _crafter-auth_install/data/repos/sites/samplesite/sandbox_
+
+2. Select the Root folder of the Crafter CMS site you want to import. Usually something like _crafter-auth_install/data/repos/sites/samplesite/sandbox_
+
 ![](https://raw.githubusercontent.com/wiki/cortiz/crafter-intellij-plugin/img/import_site_select.png)    
 
 3. Use the _Import Project from External Model_, 
