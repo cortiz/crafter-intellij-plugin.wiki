@@ -20,7 +20,7 @@
 
    Or use this to install a beta or prerelease version.
 
-[Installing a Plugin from Disk](https://www.jetbrains.com/help/idea/installing-plugin-from-disk.html) downloading the latest version from [Release](https://github.com/cortiz/crafter-intellij-plugin/releases)
+[Installing a Plugin from Disk](https://www.jetbrains.com/help/idea/installing-plugin-from-disk.html) downloading the [latest version](https://github.com/cortiz/crafter-intellij-plugin/releases/download/v0.1/crafter-intellij-plugin-0.1.0.zip) from [Release](https://github.com/cortiz/crafter-intellij-plugin/releases)
 
 ## Features
 
