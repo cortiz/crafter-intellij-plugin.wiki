@@ -11,7 +11,7 @@
 
 ## 1. Requirements 
 
-* Intelij CE or Ultimante 2017.1 or newer running on a *Java 8* JVM
+* Intelij CE or Ultimate 2017.1 or newer running on a *Java 8* JVM
 
 
 ## 2. Installing the plugin.
@@ -28,4 +28,7 @@
 
 * [Import an existing Crafter CMS Site](https://github.com/cortiz/crafter-intellij-plugin/wiki/Import-Crafter-CMS-Site)
 
+
+### Debuging
+* [Debug Crafter CMS site groovy scripts](https://github.com/cortiz/crafter-intellij-plugin/wiki/Debug-Groovy-Scripts)
     
